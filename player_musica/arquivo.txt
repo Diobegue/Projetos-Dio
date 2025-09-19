@@ -1,0 +1,60 @@
+const songs = [
+  {
+    musica : 'Highway to Hell',
+    banda: 'AC/DC',
+    src:'musicas/ac-dc.mp3',
+    capa: 'imagens/Highwaytohell.jpg'
+  },
+  {
+    musica:'I Was Made For lovin You',
+    banda:'Kiss',
+    src:'musicas/Kiss - I Was Made For Lovin  You.mp3',
+    capa:'imagens/KissDestroyer.jpg'
+  },
+  {
+    musica:'The Trooper',
+    banda:'Iron Maiden',
+    src:'musicas/Iron Maiden - The Trooper (Official Video) [X4bgXH3sJ2Q].mp3',
+    capa:'imagens/iron-maiden-sanctuary-single-cover.jpg'
+  }
+]
+
+
+songName.innerText = 'Highway to Hell'
+bandName.innerHTML = 'AC/DC'
+
+function playSong() {
+  if(song.paused) {
+    song.play();
+    play.style.display = 'none'
+    pause.style.display = 'inline-block'
+  }else{
+    song.pause();
+    play.style.display = 'inline-block';
+    pause.style.display = 'none';
+  }
+}
+
+play.addEventListener('click', playSong);
+pause.addEventListener('click', playSong);
+
+let currentSong = 0;
+
+function leadSong(i) {
+  songName.innerText = songs[i].musica;
+  bandName.innerHTML = songs[i].banda;
+  song.src = songs[i].src;
+  document.getElementById('cover').src = songs[i].capa;
+  song.load();
+  playSong()
+}
+
+next.addEventListener('click', function() {
+  currentSong = (currentSong + 1) % songs.length;
+  leadSong(currentSong);
+})
+
+previous.addEventListener('click', function () {
+  currentSong = (currentSong - 1 + songs.length) % songs.length
+  leadSong(currentSong)
+})

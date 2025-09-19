@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facebook post Box Clone | Diobergue</title>
+  <!-- fontAwesome CDN link Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- style css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="wrapper">
+      <section class="post">
+        <header>Criar Poste</header>
+        <form action="#">
+          <div class="content">
+            <img src="./fb-icons/logo.png" alt="">
+            <div class="details">
+              <p>CodeDios-stone</p>
+              <div class="privacy">
+                <i class="fas fa-user-friends"></i>
+                <span>Friends</span>
+                <i class="fas fa-caret-down"></i>
+              </div>
+            </div>
+          </div>
+          <textarea placeholder="O que está pesando hoje, CodeDios-stone?" required></textarea>
+          <div class="theme-emoji">
+            <img src="./fb-icons/theme.svg" alt="">
+            <img src="./fb-icons/smile.svg" alt="">
+          </div>
+          <div class="options">
+            <p>Adicione seu post</p>
+            <ul class="list">
+              <li><img src="./fb-icons/gallery.svg" alt=""></li>
+              <li><img src="./fb-icons/tag.svg" alt=""></li>
+              <li><img src="./fb-icons/emoji.svg" alt=""></li>
+              <li><img src="./fb-icons/mic.svg" alt=""></li>
+              <li><img src="./fb-icons/more.svg" alt=""></li>
+            </ul>
+          </div>
+          <button>Post</button>
+        </form>
+      </section>
+      <section class="audience">
+        <header>
+          <div class="arrow-back"><i class="fas fa-arrow-left"></i></div>
+          <p>Selecionar contatos</p>
+        </header>
+        <div class="content">
+          <p>quem pode ver sua publicação?</p>
+          <span>Lorem ipsum dolor sit amet cculpa, nihil libero, saepe provident inventore tenetur laudantium.</span>
+        </div>
+        <ul class="list">
+          <li>
+            <div class="column">
+              <div class="icon"><i class="fas fa-user-friends"></i></div>
+              <div class="details">
+                <p>Friends</p>
+                <span>Your friends on Facebook</span>
+              </div>
+            </div>
+            <div class="radio"></div>
+          </li>
+          <li class="active">
+            <div class="column">
+              <div class="icon"><i class="fas fa-globe-asia"></i></div>
+              <div class="details">
+                <p>Púlico</p>
+                <span>Anyone on or off Facebook</span>
+              </div>
+            </div>
+            <div class="radio"></div>
+          </li>
+          <li>
+            <div class="column">
+              <div class="icon"><i class="fa-solid fa-user"></i></i></div>
+              <div class="details">
+                <p>Specific</p>
+                <span>Only show to some fiends</span>
+              </div>
+            </div>
+            <div class="radio"></div>
+          </li>
+          <li>
+            <div class="column">
+              <div class="icon"><i class="fa-solid fa-lock"></i></i></div>
+              <div class="details">
+                <p>Only me</p>
+                <span>Only you can see your post</span>
+              </div>
+            </div>
+            <div class="radio"></div>
+          </li>
+          <li>
+            <div class="column">
+              <div class="icon"><i class="fa-solid fa-gear"></i></i></div>
+              <div class="details">
+                <p>Custum</p>
+                <span>Include and exclude friends</span>
+              </div>
+            </div>
+            <div class="radio"></div>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+
+</html>
