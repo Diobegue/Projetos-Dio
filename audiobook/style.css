@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(
+    to bottom,
+    rgb(18, 50, 63) 50%,
+    rgb(3, 3, 3) 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgb(228, 228, 228);
+}
+
+.container-aplicativo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+#capitulo {
+  font-size: 22.4px;
+  font-weight: 700;
+  text-align: center;
+}
+#nome-autor {
+  font-size: 19.2px;
+}
+
+#container-botoes {
+  display: flex;
+  gap: 10px;
+}
+
+#back,
+#next {
+  width: 40px;
+}
+
+#back,
+#next,
+.play,
+.pause {
+  cursor: pointer;
+}
+
+#play-pause {
+  width: 60px;
+}
+
+.pause {
+  display: none;
+}
+
+.tocando .play {
+  display: none;
+}
+
+.tocando .pause {
+  display: block;
+}
